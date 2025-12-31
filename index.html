@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Section</title>
+    <link rel="stylesheet" href="./styles.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+     <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+ 
+<!-- Explore Latest Tech Blog -->  
+<style>
+  /* Section Styling */
+  .blog-section {
+    padding: 60px 15px;
+    background-color: #ffffff;
+  }
+
+  .blog-section h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center;
+    color: #002855; /* Dark Blue */
+  }
+
+  .blog-section h2 span {
+    color: #e63946; /* Red */
+  }
+
+  .blog-section p {
+    text-align: left;
+    font-size: 0.9rem;
+    color: #6c757d; /* Gray */
+    margin-bottom: 40px;
+  }
+
+  /* Blog Cards */
+  .blog-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .blog-card:hover{
+    background-color: #002855;
+    color: white;
+  }
+
+  .blog-card:hover h5 ,.blog-card:hover .read-more ,.blog-card:hover p{
+    color: white;
+  }
+
+  .blog-card:hover .read-more{
+    border: 2px solid white;
+  }
+
+  .blog-card h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #002855;
+  }
+
+  .blog-card .date {
+    font-size: 0.8rem;
+    color: #ff7b00; /* Red */
+    font-weight: 700;
+  }
+
+  .blog-card p {
+    font-size: 0.85rem;
+    color: #6c757d; /* Gray */
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+
+  .blog-card .read-more {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #002855;
+    border: 2px solid #002855;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  .blog-card .read-more:hover {
+    background-color: #002855;
+    color: #fff;
+  }
+
+  .text-danger{
+    color: #ff7b00 !important;
+  }
+</style>
+
+
+<!-- Video -->
+<style>
+  #video-Section{
+  /* display: flex; */
+  /* flex-wrap: wrap; */
+
+  width: 100%;
+  height: 95vh;
+  justify-content:space-between;
+  align-items: flex-start;
+  /* margin: 50px 0; */
+  /* padding: 30px 30px; */
+  
+  bottom: 0;
+  /* background: rgba(0, 0, 0, 0.5); */
+  color: #f1f1f1;
+  /* width: 100%; */
+  /* padding: 20px; */
+  
+}
+
+#video-Section .shop1{
+  /* background-image: url('img/banner/b10.jpg'); */
+  /* background-image: url('img/video/4620480-uhd_4096_2160_25fps.mp4'); */
+  height: 95vh;
+  width: 100%;
+  background-size: cover;
+  background-position: top 25% right 0;
+  /* padding: 0 80px; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  /* margin: 0 0 0 15px; */
+  transition: transform 0.2s ease;
+  /* z-index: -1; */
+}
+
+
+.back-video{
+  position: absolute;
+  /* right: 0; */
+  /* bottom: 0; */
+  z-index: -1;
+  width: 100%;
+  height: 95vh;
+}
+
+#video-Section .title{
+  top: 50%;
+}
+
+.title h1{
+  /* font-size: 26px; */
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: white;
+  /* align-content: center;
+  align-items: center; */
+  align-self: center;
+}
+
+.title h5{
+  /* font-size: 26px; */
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: white;
+  /* align-content: center;
+  align-items: center; */
+  align-self: center;
+}
+</style> 
+
+<style>
+  /* Default transparent background */
+  .iwrap {
+      background-color: transparent;
+      transition: background-color 0.3s ease-in-out;
+  }
+
+  /* Active background colors */
+  .iwrap.active-startup {
+      background-color: #ffcc00; /* Yellow for Startup Business */
+  }
+
+  .iwrap.active-medium {
+      background-color: #28a745; /* Green for Medium Level */
+  }
+
+  .iwrap.active-enterprise {
+      background-color: #007bff; /* Blue for Enterprise-ready */
+  }
+</style>
+
+<!-- Side button -->
+ <style>
+  .offset-text {position: fixed; top: 44%; right: -6px; z-index: 9999999999999999 !important; transform: rotate(271deg); padding: 8px; border: #000; background-color: #ff7b00 !important; color: white !important; cursor: pointer; font-size: 8px; border-radius: 0px;}
+  @media(max-width:477px){.offset-text {right: -30px; padding: 4px !important;}
+ }
+ </style>
+
+ <style>
+  body {
+      margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+  }
+
+</style>
+
+</head> 
+<body>
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand" href="./index.html">
+        <img src="./img/Logo/logo.png" alt="Logo">
+      </a>
+      <!-- Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="learnDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">COMPANY</a>
+            <div class="dropdown-menu dropdown-menu-full" aria-labelledby="learnDropdown" style="width: 120px; right: 20px; left: 0% !important;">
+                <a class="dropdown-item" href="./about-us.html">About Us</a>
+                <a class="dropdown-item" href="./careers.html">Careers</a>
+                <a class="dropdown-item" href="./contact-us.html">Contact Us</a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="./services.html" id="solutionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              SERVICES
+            </a>
+            <div class="dropdown-menu dropdown-menu-full" aria-labelledby="solutionsDropdown">
+              <div class="content-wrapper">
+                <section class="services-section">
+                    <div class="container">
+                      <div class="row">
+                        <!-- Description Section -->
+                        <div class="col-md-5 mobile-display-none" style="margin-left: 20px; text-align: justify;">
+                          <img src="./img/headerSection/view-from-hands-pretty-woman-sitting-table-black-shirt-working-laptop-co-working-office-stationery-hands-typing-drinking-coffee-freelance.jpg" alt="Laptop and Coffee" class="img-fluid mb-3" style="width: 80%; height: 40vh;">
+                          <p class="services-description" style="width: 80%;">
+                            Scribit Solutions is a one-stop solution for all your digital requirements; thus, we are Scribit Solutions. We possess a team of admirably talented Digital Marketers, Web Developers and Designers, Content creators.
+                          </p>
+                          <a href="./services.html" class="btn btn-primary contact-btn" style="width: 40%; font-size: 13px; color: white;">EXPLORE SERVICES</a>
+                        </div>
+                        <!-- Links Section -->
+                        <div class="col-md-6">
+                          <div class="row">
+                            <!-- cOLUMN 2 -->
+                            <div class="col-md-6 mb-4">
+                              <h6>WEB DEVELOPMENT</h6>
+                              <a href="./web-development.html">Website Development</a>
+                              <a href="./cms.html">Content Management System (CMS)</a>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                              <a href="./mobile-app-development.html"><h6>MOBILE APP DEVELOPMENT</h6></a>
+                              <a href="./android-app-development.html">Android App Development</a>
+                              <a href="./ios-app-development.html">IOS App Development</a>
+                            </div>
+
+                            <!-- Column 3 -->
+                            <div class="col-md-6 mb-4">
+                              <a href="./digital-marketing.html"><h6>Digital Marketing</h6></a>
+                              <a href="./search-engine-optimization.html">Search Engine Optimization</a>
+                              <a href="./social-media-optimization.html">Social Media Optimization</a>
+                              <a href="./search-engine-marketing.html">Search Engine Marketing</a>
+                              <a href="./social-media-marketing.html">Social Media Marketing</a>
+                            </div>
+                            <!-- Column 3 -->
+                            
+                            <!-- Column 4 -->
+                            <div class="col-md-6 mb-4">
+                              <h6>Content Writing</h6>
+                              <a href="./promotional-content.html">Promotional Writing</a>
+                              <a href="./technical-writing.html">Technical Writing</a>
+                              <a href="./whatsapp-marketing.html"><h6>Whatsapp Marketing</h6></a>
+                            </div>
+                            
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item dropdown"> 
+            <a class="nav-link dropdown-toggle" href="#" id="industryDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">INDUSTRY</a>
+            <div class="dropdown-menu dropdown-menu1 dropdown-menu-full" aria-labelledby="industryDropdown">
+              <div class="content-wrapper">
+                <section class="services-section">
+                    <div class="container">
+                      <div class="row">
+                        <!-- Description Section -->
+                        <div class="col-md-5 mobile-display-none" style="margin-left: 20px; text-align: justify;">
+                          <img src="./img/headerSection/person-working-html-computer_23-2150038860.png" alt="Laptop and Coffee" class="img-fluid mb-3" style="width: 80%; height: 40vh;">
+                          <p class="services-description" style="width: 80%;">
+                            Scribit Solutions helps accelerate innovation and gratify industry specific best-practices and methodologies to help run your core business efficiently.
+                          </p>
+                          <a href="./services.html" class="btn btn-primary contact-btn" style="width: 40%; font-size: 13px; color: white;">EXPLORE SERVICES</a>
+                        </div>
+                        <!-- Links Section -->
+                        <div class="col-md-6">
+                          <div class="row">
+                            <!-- Column 1 -->
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./retail-and-ecommerce.html"><h6>Retail and Ecommerce </h6></a>
+                            </div>
+
+                            <!-- cOLUMN 2 -->
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./education-and-e-learning.html"><h6>Education and E-Learning</h6></a>
+                            </div>
+                            <!-- Column 3 -->
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./travel-and-tourism.html"> <h6>Travel and Tourism</h6></a>
+                            </div>
+                            <!-- Column 3 -->
+                            
+                            <!-- Column 4 -->
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./realestate.html"><h6>Real Estate</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./automotive.html"><h6>Automotive</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./manufacturing.html"><h6>Manufacturing</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./professional-services.html"><h6>Professional Services</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./logistics-and-transportation.html"><h6>Logistics and Transportation</h6></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./portfolio.html">PORTFOLIO</a>
+          </li>
+          <div class="nav-item">
+            <a class="btn btn-primary contact-number" href="./contact-us.html">Free Consultation</a>
+          </div>
+        </ul>
+      </div>
+    </div>
+  </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero-section text-center container" hidden>
+        <div class="row align-items-center" style="height: 60vh;">
+            <!-- Text Content -->
+            <div class="col-lg-6 text-lg-start">
+                <h1 class="hero-title mb-4" style="color: #445765; font-weight: bold;" >Deploy AI/ML Models in <br> 90% Less Time and Cost!</h1>
+                <p class="hero-text mb-4">
+                    Built with enterprise scale and security, Scribit Solutions MLOps integrates model development seamlessly with your existing CI/CD process. Enabling businesses to deploy models securely and at scale in <strong>90% less time and cost</strong> compared to homegrown solutions!
+                </p>
+                <a href="#" class="btn contact-btn">CONSULT OUR EXPERTS</a>
+            </div>
+            <!-- Full-Width Image Section -->
+            <div class="col-lg-6">
+                <div id="imageCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="./img/gif/Animation1735621495819.gif" class="full-width-image" alt="Image 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./img/gif/Animation - 1735624301412.gif" class="full-width-image" alt="Image 2">
+                            <!-- <video src="./img/gif/f8d803fdb7e747bcbfd907475502c3ce.webm" autoplay class="full-width-image" alt="Image 2"></video> -->
+                            <!-- <video autoplay loop muted playsinline class="full-width-image" style="object-fit: cover; width: 100%; height: 100%;">
+                              <source src="./img/gif/2982c5c30f004fc68787ced4aa4978a7.webm" type="video/webm">
+                          </video> -->
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./img/gif/giphy.webp" class="full-width-image" alt="Image 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="hero-section text-center container position-relative" style="overflow: hidden; max-width: 1350px; margin-top: 0px;">
+      <!-- Background Video -->
+      <!-- <video autoplay loop muted playsinline class="position-absolute top-0 start-0 w-100 h-100" style="object-fit: cover; z-index: -1;">
+          <source src="./img/video/istockphoto-991411182-640_adpp_is.mp4_1735813292229.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+      </video> -->
+      
+      <!-- Content -->
+       <div class="banner-section row align-items-center">
+          <!-- Text Content -->
+          <div class="col-lg-6 text-lg-start mobile-display-none" style="padding: 50px;">
+              <h1 class="hero-title mb-4" style="font-weight: bold; color: #002c5f;">
+                Innovative Web Development for Limitless Growth!
+              </h1>
+              <p class="hero-text mb-4" style="color: #002c5f;">
+                We design innovative, high-performance, and seamless user experience-sensitive websites. They are all built to achieve measurable business growth. Our expert team combines creativity and cutting-edge technology to provide responsive, scalable, and conversion-driven digital experiences.
+              </p>
+              <a href="./contact-us.html" class="btn btn-primary contact-btn" style="color: white;">CONSULT OUR EXPERTS</a>
+          </div>
+          <!-- Full-Width Image Section -->
+          <div class="col-lg-6" style="padding-right: 0px;">
+              <div id="imageCarousel" class="carousel slide" data-bs-ride="carousel">
+                  <div class="carousel-inner">
+                      <div class="carousel-item active">
+                          <!-- <img src="./img/gif/Untitled design (4).gif" class="full-width-image" alt="Image 1"> -->
+                          <video class="full-width-video" autoplay loop muted playsinline style="width: 99%;height: auto; object-fit: cover;display: block;">
+                            <source src="./img//gif/Untitled design (9).mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                          </video>
+                      </div>
+                      <div class="carousel-item">
+                          <!-- <img src="./img/gif/DIGITAL MARKETING.gif" class="full-width-image" alt="Image 2"> -->
+                          <video class="full-width-video" autoplay loop muted playsinline style="width: 99%;height: auto; object-fit: cover;display: block;">
+                            <source src="./img//gif/Untitled design (7).mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                          </video>
+                        </div>
+                      <div class="carousel-item">
+                          <!-- <img src="./img/gif/social-media-marketing.gif" class="full-width-image" alt="Image 3"> -->
+                          <video class="full-width-video" autoplay loop muted playsinline style="width: 99%;height: auto; object-fit: cover;display: block;">
+                            <source src="./img//gif/Untitled design (10).mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                          </video>                      
+                        </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+          <!-- Count -->
+          <section class="space-top space-extra-bottom mt-5" style="padding-bottom:0" hidden>
+       
+            <div class="space background-image" style="background-image: url(./img/counter-bg-2-1.jpg); height: 23vh;">
+       <div class="container">
+          <div class="row justify-content-between gy-4">
+             <div class="col-6 col-lg-3">
+                <div class="counter-media">
+                   <div class="counter-media__icon">
+                    <img src="./img/ThirdSection/count-1-1.png" alt="icon"></div>
+                   <div class="media-body">
+                      <span class="counter-media__number h1 text-white">20+</span>
+                      <p class="counter-media__title text-white">Digital Marketing  </p>
+                   </div>
+                </div>
+             </div>
+             <div class="col-6 col-lg-3">
+                <div class="counter-media">
+                   <div class="counter-media__icon"><img src="./img/ThirdSection/count-1-3 (1).png" alt="icon"></div>
+                   <div class="media-body">
+                      <span class="counter-media__number h1 text-white">15+</span>
+                      <p class="counter-media__title text-white">Web Development  </p>
+                   </div>
+                </div>
+             </div>
+             <div class="col-6 col-lg-3">
+                <div class="counter-media">
+                   <div class="counter-media__icon"><img src="./img/ThirdSection/count-1-3.png" alt="icon"></div>
+                   <div class="media-body">
+                      <span class="counter-media__number h1 text-white">1750+</span>
+                      <p class="counter-media__title text-white">Content Creation </p>
+                   </div>
+                </div>
+             </div>
+             <div class="col-6 col-lg-3">
+                <div class="counter-media">
+                   <div class="counter-media__icon"><img src="./img/ThirdSection/count-1-4.png" alt="icon"></div>
+                   <div class="media-body">
+                      <span class="counter-media__number h1 text-white">4500+</span>
+                      <p class="counter-media__title text-white">Academic Orders</p>
+                   </div>
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+        </section>
+
+
+        <div class="mt-4" >
+          <h2 class="mb-1" style="font-weight: 900; font-size: 2.5rem; color: black;" hidden>
+            <marquee> WE PROVIDE A SERVICES FOR
+              <span style="color: #ff0000;">BUSINESS </span>DEVELOPMENT. </marquee>
+          </h2>
+        </div>
+
+
+                    <!-- We transform Evergy Business  -->
+                    <section class="stats-section text-center py-5 mt-5" data-aos="fade-up" style="background-color: #002c5f; color: #fff;">
+                      <div class="container" style="max-width: 1250px;">
+                          <!-- Heading -->
+                          <h2 class="mb-4" style="font-weight: 900; font-size: 2.8rem;">
+                              WE TRANSFORM EVERY INDUSTRY AND 
+                              <span style="color: #ff7b00;">BUSINESS </span>PROCESSES.
+                          </h2>
+                          
+                          <!-- Stats Row -->
+                          <div class="row text-center mt-4">
+                              <!-- Stat Item -->
+                              <div class="col-lg-2 col-md-6 col-6 mb-4">
+                                  <h3 style="font-size: 2rem; font-weight: bold;">7<span style="color: #ff7b00;">+</span></h3>
+                                  <p style="margin: 0;">YEARS IN BUSINESS</p>
+                              </div>
+                              <!-- Stat Item -->
+                              <div class="col-lg-2 col-md-6 col-6 mb-4">
+                                  <h3 style="font-size: 2rem; font-weight: bold;">300<span style="color: #ff7b00;">+</span></h3>
+                                  <p style="margin: 0;">IT PROFESSIONALS</p>
+                              </div>
+                              <!-- Stat Item -->
+                              <div class="col-lg-4 col-md-6 col-6 mb-4 mobile-display-none">
+                                  <h3 style="font-size: 2rem; font-weight: bold;">ISO 9001 <span style="color: #ff7b00;">CERTIFIED</span></h3>
+                                  <p style="margin: 0;">NASSCOM & STPI ACCREDITATION</p>
+                              </div>
+                              <!-- Stat Item -->
+                              <div class="col-lg-2 col-md-6 col-6 mb-4">
+                                  <h3 style="font-size: 2rem; font-weight: bold;">1,500<span style="color: #ff7b00;">+</span></h3>
+                                  <p style="margin: 0;">CLIENTS WORLDWIDE</p>
+                              </div>
+                              <!-- Stat Item -->
+                              <div class="col-lg-2 col-md-6 col-5 mb-4">
+                                  <h3 style="font-size: 2rem; font-weight: bold;">7,500<span style="color: #ff7b00;">+</span></h3>
+                                  <p style="margin: 0;">PROJECTS EXECUTED</p>
+                              </div>
+                          </div>
+                      </div>
+                  </section>
+    
+
+                  <div class="container mt-5" data-aos="fade-up">
+                    <div class="commitment-section" style="padding: 0; background-color: white;">
+                        <h2>SCRIBIT SOLUTIONS <span>PLATFORM</span></h2>
+                        <p>
+                          Scribit Solutions is your one-stop solution for anything digital for: Digital Marketers, Web Developers and Designers, 
+                            Content creators.
+                            We strive at bringing talent and technology under one umbrella to achieve your digital ambitions.
+                        </p>
+                    </div>
+                
+                    <!-- Tabs navigation -->
+                    <ul class="nav nav-tabs" id="sectionTabs" role="tablist">
+                        <li class="nav-item" style="width: 25%;">
+                          <a id="startup-iwrap" data-bs-toggle="tab" href="#mlops" role="tab">
+                            <div class="iwrap">
+                                <div class="icon-h text-center">
+                                    <div class="icon-bg icon-1 dflex-center">
+                                        <img src="./img/Logo/New folder/startup-business_11160467.png" class="lazy dicon loaded" alt="Startup Business" style="margin-top: 15px; width: 50px;">
+                                    </div>
+                                </div>
+                                <hr style="width: 20px; margin: auto;">
+                                <a class="nav-link active" style="border: none;">Startup Business</a>
+                            </div>
+                            </a>
+                        </li>
+                        <li class="nav-item" style="width: 25%;">
+                          <a id="medium-iwrap" data-bs-toggle="tab" href="#ai-monitoring" role="tab">
+                            <div class="iwrap">
+                                <div class="icon-h text-center">
+                                    <div class="icon-bg icon-1 dflex-center">
+                                        <img src="./img/Logo/New folder/analysis_11703714.png" class="lazy dicon loaded" alt="Medium Level" style="margin-top: 15px; width: 50px;">
+                                    </div>
+                                </div>
+                                <hr style="width: 20px; margin: auto;">
+                                <a class="nav-link">Medium Level</a>
+                            </div>
+                            </a>
+                        </li>
+                        <li class="nav-item" style="width: 25%;">
+                          <a id="enterprise-iwrap" data-bs-toggle="tab" href="#enterprise-ready" role="tab">
+                            <div class="iwrap">
+                                <div class="icon-h text-center">
+                                    <div class="icon-bg icon-1 dflex-center">
+                                        <img src="./img/Logo/New folder/verified_1247098.png" class="lazy dicon loaded" alt="Enterprise-ready" style="margin-top: 15px; width: 50px;">
+                                    </div>
+                                </div>
+                                <hr style="width: 20px; margin: auto;">
+                                <a class="nav-link">Enterprise-ready</a>
+                            </div>
+                            </a>
+                        </li>
+                    </ul>
+                
+                    <!-- Tabs content -->
+                    <div class="tab-content mt-4">
+                        <div class="tab-pane fade show active" id="mlops" role="tabpanel">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <img src="./img/website/small/240_F_238405533_yyX4K55OmH2LiM7LQ01ITn6kl0b6J6K8.jpg" class="img-fluid" alt="Startup Business">
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>Startup Business</h3>
+                                    <p>Starting a business? We will help you to have a powerful online and 
+                                      responsive web development, strategic marketing, and conversion-
+                                      focused efforts for startups to get geared. Let's convert your idea into a 
+                                      converted digital success story-from custom UI/UX to brand identity.
+                                      </p>
+                                </div>
+                            </div>
+                        </div>
+                
+                        <div class="tab-pane fade" id="ai-monitoring" role="tabpanel">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <img src="./img/website/medium/images.png" class="img-fluid" alt="Medium Level">
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>Powering Medium-Level Startups for Scalable Success!</h3>
+                                    <p>Speed up your growth with tailor-made solutions. Our data-driven 
+                                      approach supports consistent scaling and competitive advantage.
+                                     </p>
+                                </div>
+                            </div>
+                        </div>
+                
+                        <div class="tab-pane fade" id="enterprise-ready" role="tabpanel">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <img src="./img/website/enterprise/enterprise-campaign-corporation-establishment-concept.jpg" class="img-fluid" alt="Enterprise-ready">
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>Enterprise-Grade Solutions for Unmatched Digital Growth!</h3>
+                                    <p>From our interface directly to multiple robust infrastructures, 
+                                      automating everything to connect internationally:
+                                     <li class="text-white">We help with all integration between your large enterprise's tech 
+                                      and automated systems built on top of it to meet the most complex 
+                                      needs these businesses have.
+                                     <li class="text-white">We help Start-ups; SMEs & Enterprises make decisive business 
+                                      choices.
+                                      <li class="text-white">We empower businesses of all sizes with data-backed strategies, 
+                                      high-performance websites, and innovative digital marketing 
+                                      solutions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <script>
+                  document.addEventListener("DOMContentLoaded", function () {
+                      // Define the elements that should change background when active
+                      const iwrapElements = {
+                          "mlops": document.getElementById("startup-iwrap"),
+                          "ai-monitoring": document.getElementById("medium-iwrap"),
+                          "enterprise-ready": document.getElementById("enterprise-iwrap")
+                      };
+              
+                      // Ensure elements exist before proceeding
+                      if (!iwrapElements["mlops"] || !iwrapElements["ai-monitoring"] || !iwrapElements["enterprise-ready"]) {
+                          console.error("One or more tab elements are missing! Check your IDs.");
+                          return;
+                      }
+              
+                      // Listen for Bootstrap tab change event
+                      document.querySelectorAll('[data-bs-toggle="tab"]').forEach(tab => {
+                          tab.addEventListener("shown.bs.tab", function (event) {
+                              // Get the active tab ID
+                              const newTabId = event.target.getAttribute("href").substring(1); // Remove the #
+              
+                              console.log("Tab changed to:", newTabId); // Debugging log
+              
+                              // Remove all active classes from iwrap elements
+                              Object.values(iwrapElements).forEach(el => {
+                                  el.classList.remove("active-startup", "active-medium", "active-enterprise");
+                              });
+              
+                              // Apply the correct active class
+                              if (iwrapElements[newTabId]) {
+                                  if (newTabId === "mlops") {
+                                      iwrapElements[newTabId].classList.add("active-startup");
+                                  } else if (newTabId === "ai-monitoring") {
+                                      iwrapElements[newTabId].classList.add("active-medium");
+                                  } else if (newTabId === "enterprise-ready") {
+                                      iwrapElements[newTabId].classList.add("active-enterprise");
+                                  }
+                              } else {
+                                  console.warn("No matching tab found for:", newTabId);
+                              }
+                          });
+                      });
+                  });
+              </script>
+              
+              
+
+
+      <!-- We Assist -->
+      <section class="business-services">
+        <div class="container">
+          <div class="row">
+            <!-- Introductory Section -->
+            <div class="col-md-6" data-aos="fade-right">
+              <h2>
+                WE ASSIST STARTUPS, SME'S AND LARGE ENTERPRISES IN MAKING 
+                CRITICAL <span>BUSINESS</span> DECISIONS.
+              </h2>
+              <p style="text-align: justify;">
+                At Scribit Solutions, we assist startups, SMEs, and large enterprises in making critical business decisions with data-driven insights, cutting-edge web solutions, and strategic digital marketing. Our expertise lies in creating high-performance websites, automation-driven solutions, and growth-focused strategies that empower businesses to scale.
+              <br> For startups, we provide end-to-end digital solutions that lay a strong foundation for success. SMEs benefit from our tailored web development and marketing strategies, ensuring sustained growth. Enterprises leverage our advanced technologies and seamless integrations to stay ahead of the competition.
+              </p>
+              <a href="./services.html" class="explore-btn">EXPLORE SERVICES</a>
+            </div>
+            <!-- Services Section -->
+            <div class="col-md-6" data-aos="fade-left">
+              <div class="row">
+                <div class="margin-top-mobile col-md-6 service-item">
+                  <img src="./img/WeAssist/web-development.png" alt="Website Icon">
+                  <h3>WEB DEVELOPMENT</h3>
+                  <p>
+                    At Scribit Solutions, We craft high-performance, scalable, and user-centric websites that drive business growth <a href="./web-development.html" class="text-danger">read more</a>
+                  </p>
+                </div>
+                <div class="col-md-6 service-item">
+                  <img src="./img/WeAssist/mobile-app-development.png" alt="App Development Icon">
+                  <h3>APP DEVELOPMENT</h3>
+                  <p>
+                    In functionality, performance, and user 
+                    experience, custom develop applications <a href="./mobile-app-development.html" class="text-danger">read more</a>
+                  </p>
+                </div>
+                <div class="col-md-6 service-item">
+                  <img src="./img/WeAssist/software-development.png" alt="Web Development Icon">
+                  <h3>SEARCH ENGINE OPTIMIZATION</h3>
+                  <p>
+                    Make high visibility with data-
+driven, SEO-optimised strategies <a href="./search-engine-optimization.html" class="text-danger">read more</a>
+                  </p>
+                </div>
+                <div class="col-md-6 service-item">
+                  <img src="./img/WeAssist/it-consulting.png" alt="IT Consulting Icon">
+                  <h3>SOCIAL MEDIA MARKETING</h3>
+                  <p>
+                    Consume the visibility across platforms 
+through campaigns targeted ads <a href="./social-media-marketing.html" class="text-danger">read more</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section class="bg-dark py-5" style="background-image: url('./img/3-wht-hb.svg');" hidden>
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-5">
+              <img src="./img/Logo/Logo edited.png" alt="Datatron 3.0" class="img-fluid" />
+            </div>
+            <div class="col-md-1">
+                <div class="liner"></div>
+            </div>
+            <div class="col-md-6">
+              <!-- <h2 class="text-white mb-4">Datatron 3.0</h2> -->
+              <ul class=" text-white mb-4" style="list-style-type: disc !important;">
+                <li class="d-flex align-items-center mb-3">
+                  <i class="fa fa-circle me-2 text-primary" style="font-size: 7px;"></i>
+                  <span>JupyterHub Integration</span>
+                </li>
+                <li class="d-flex align-items-center mb-3">
+                  <i class="fa fa-circle me-2 text-primary" style="font-size: 7px;"></i>
+                  <span>Simplified Kubernetes Management</span>
+                </li>
+                <li class="d-flex align-items-center mb-3">
+                  <i class="fa fa-circle me-2 text-primary" style="font-size: 7px;"></i>
+                  <span>Enterprise Feature Enhancements</span>
+                </li>
+              </ul>
+              <a href="#" class="btn btn-primary rounded-pill px-4 py-2 ms-5"><span style='font-size:18px;'>&#8594; </span> <span class="right-shift">LEARN MORE </span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Development  -->
+ <section class="our-development" style="background-color: #002855;">
+  <div class="container my-5 pt-5 pb-4">
+     <h2 class="section-heading text-white">OUR DEVELOPMENT <span>PROCESS</span></h2>
+     <p class="text-center text-secondary text-white mt-3">
+      We follow a strategic approach, starting with detailed planning and innovative design, followed by agile development and rigorous testing. Our process ensures scalable, high-performance, and user-friendly solutions tailored to your needs.
+     </p>
+     
+     <div class="row text-center mt-4">
+         <!-- Step 1 -->
+         <div class="col-md-3 process-step">
+             <div class="process-icon"><i class="fas fa-clipboard-list"></i></div>
+             <h5 class="process-title">POST YOUR PROJECT REQUIREMENTS</h5>
+             <p class="process-text">Our talent analyzes and assigns the best developers for you.</p>
+         </div>
+ 
+         <!-- Step 2 -->
+         <div class="col-md-3 process-step">
+             <div class="process-icon"><i class="fas fa-comments"></i></div>
+             <h5 class="process-title">DISCUSS PROJECT DETAILS WITH OUR ANALYSTS</h5>
+             <p class="process-text">Strategic consultation to refine and define  the project's roadmap.</p>
+         </div>
+ 
+         <!-- Step 3 -->
+         <div class="col-md-3 process-step">
+             <div class="process-icon"><i class="fas fa-calendar-alt"></i></div>
+             <h5 class="process-title">CHOOSE ENGAGEMENT TERMS & TIMELINES</h5>
+             <p class="process-text">Choose a development model, and choose your timeline that suits your goals.</p>
+         </div>
+ 
+         <!-- Step 4 -->
+         <div class="col-md-3 process-step">
+             <div class="process-icon"><i class="fas fa-file-signature"></i></div>
+             <h5 class="process-title">REVIEW AND SIGN THE PROJECT AGREEMENT</h5>
+             <p class="process-text">Formalizing your plan with a custom contract before we start to build it-in.</p>
+         </div>
+     </div>
+ </div>
+ </section>
+
+      <!-- Our Commitment & Gaurantee -->
+      <section class="commitment-section">
+        <div class="container">
+          <!-- Section Heading -->
+          <h2>OUR COMMITMENT & <span>GUARANTEE</span></h2>
+          <p>
+            Scribit Solution can provide guarantee high-quality, innovative, and results-driven solutions in website development and digital marketing. With on-time delivery and strategic execution, we ensure your business achieves maximum growth, visibility, and success.
+          </p>
+    
+          <!-- Commitment Cards -->
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/transparency.png" alt="Transparency Icon">
+                <h6>100% TRANSPARENCY</h6>
+                <p>
+                  At Scribit Solutions, we believe in complete transparency with our clients and keep them fully updated during the entire development production cycle.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/ontime-delivery.png" alt="On-Time Delivery Icon">
+                <h6>95% ONTIME DELIVERY RATE</h6>
+                <p>
+                  Our pursuit of agile development methodology has resulted in a 95% on-time delivery track record for the past 20+ years of our operations.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/free-support.png" alt="Free Support Icon">
+                <h6>30 DAYS FREE SUPPORT POST LAUNCH</h6>
+                <p>
+                  We take complete responsibility for our work and provide free 30 days support to all our customers even after the software or mobile app has been launched.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/flexible.png" alt="Flexible Engagement Icon">
+                <h6>FLEXIBLE ENGAGEMENT MODELS</h6>
+                <p>
+                  Scribit Solutions offers tailor-made engagement models, crafted to meet the exact requirements of clients with diverse business needs.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/free-support.png" alt="Support Icon">
+                <h6>24X7 GLOBAL SUPPORT</h6>
+                <p>
+                  Our communication channels are open 24/7 to connect you with the appropriate team of experts to ensure smooth project execution.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/24-hours.png" alt="Support Icon">
+                <h6>24X7 GLOBAL SUPPORT</h6>
+                <p>
+                  Our communication channels are open 24/7 to connect you with the appropriate team of experts to ensure smooth project execution.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+        <!-- Your animated content -->
+  <!-- <div data-aos="fade-up">Yeh upar se aayega</div>
+  <div data-aos="fade-left">Yeh left se aayega</div>
+  <div data-aos="fade-right">Yeh right se aayega</div> -->
+
+      <!-- Why Choose us -->
+      <section class="why-choose-section">
+        <div class="row container">
+          <div class="col-md-6">
+          <!-- Heading -->
+          <h2>WHY DO CUSTOMERS IN OVER <span>50+</span> COUNTRIES CHOOSE SCRIBIT SOLUTIONS?</h2>
+      
+          <!-- Features Grid -->
+          <div class="features-grid">
+            <div class="feature-box">FLEXIBLE MODELS & ENGAGEMENT</div>
+            <div class="feature-box">COMPETITIVE PRICING COMMUNICATION</div>
+            <div class="feature-box mobile-display-none">SEAMLESS ROBUST IT INFRASTRUCTURE</div>
+            <div class="feature-box mobile-display-none">PROVEN EXPERTISE IN TECHNOLOGY</div>
+          </div>
+      
+          </div>
+      
+          <div class="col-md-6">
+          <!-- Testimonial -->
+          <div class="testimonial-section">
+            <img src="./img/website/happy-employees-on-a-successful-team.webp" class="img-fluid w-100" alt="Testimonial Background">
+            
+            <!-- Bootstrap Carousel -->
+            <div id="testimonialCarousel" class="carousel slide testimonial-text" data-bs-ride="carousel">
+                <!-- Bullet Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" style="background-color: black;"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" style="background-color: black;"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" style="background-color: black;"></button>
+                </div>
+    
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <h5><strong>Mrs. Nikita</strong> <span class="text-primary">. AVIA DENTAL</span></h5>
+                        <p>"You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am really satisfied with my first service."</p>
+                    </div>
+                    <div class="carousel-item">
+                        <h5><strong>Mr. Arvind</strong> <span class="text-primary">. TECH CORP</span></h5>
+                        <p>"Great pricing and support by the team. Got my website done within the deadline and with constant support. Keep it up!"</p>
+                    </div>
+                    <div class="carousel-item">
+                        <h5><strong>Mr. Avinash</strong> <span class="text-primary">. INNOVATE INC</span></h5>
+                        <p>"Writer was very thorough in their writing. They proved to be very knowledgeable on the subject and they were very prompt."</p>
+                    </div>
+                </div>
+    
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+      
+          </div>
+      
+          <!-- Explore Button -->
+          <div class="explore-btn1">
+            <a href="./portfolio.html"><button style="margin:10px 0px ;">EXPLORE YOUR NEXT</button> </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Explore Latest Blog -->
+      <section class="blog-section" data-aos="zoom-in" data-aos-duration="800">
+        <div class="container">
+          <!-- Section Header -->
+          <h2>EXPLORE LATEST TECH STORIES & NEWS</h2>
+          <p class="text-center" style="color: #002855; font-weight: bold;">TOP TECH INSIGHTS OF <span style="color: #ff7b00;">OUR BLOG</span></p>
+    
+          <div class="row gy-4">
+            <!-- Blog Cards -->
+            <div class="col-md-4">
+              <div class="blog-card">
+                <div class="date">Dec 27, 2023</div>
+                <h5>BIGGEST WEB DEVELOPMENT TRENDS</h5>
+                <p>
+                  The rise of low-code and no-code platforms is democratizing web development, allowing individuals without extensive coding knowledge to create functional websites and applications. These tools accelerate time-to-market and enable rapid prototyping, making web development more accessible...
+                </p>
+                <a href="./web-development.html" class="read-more">READ MORE</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="blog-card">
+                <div class="date">Dec 23, 2024</div>
+                <h5>HOW ARE SUSTAINABILITY AND ETHICAL PRACTICES INFLUENCING DIGITAL MARKETING?</h5>
+                <p>
+                  Consumers are increasingly valuing sustainability and ethical practices. Integrating these values into marketing campaigns, showcasing transparency, and building trust with environmentally and socially conscious audiences have become crucial strategies for brands...
+                </p>
+                <a href="./digital-marketing.html" class="read-more">READ MORE</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="blog-card">
+                <div class="date">Dec 23, 2024</div>
+                <h5>TOP CONTENT WRITING TRENDS FROM 2024</h5>
+                <p>
+                  Despite the popularity of short-form content, long-form articles continue to hold significant value, especially for SEO and establishing authority. Providing insights into creating compelling long-form content that resonates with readers can be a valuable addition to your blog...
+                </p>
+                <a href="./promotional-content.html" class="read-more">READ MORE</a>
+              </div>
+            </div>
+          </div>
+    
+        </div>
+      </section>
+    
+      <div class="certification-section container text-center my-5" style="padding-left: 5%; padding-right: 7%;">
+        <!-- <marquee> -->
+        <div class="row justify-content-center">
+            <div class="col-6 col-md-2">
+                <img src="./img/Logo/logo-3.png" alt="TiE 50 Winner 2018" class="img-fluid" style="width: 50%;">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="./img/Logo/logo-4.png" alt="AI Excellence Award 2023" class="img-fluid" style="width: 50%;">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="./img/Logo/logo-5.png" alt="Datatron Top ML 2021" class="img-fluid" style="width: 50%;">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="./img/Logo/logo-1.png" alt="Gartner Cool Vendor 2019" class="img-fluid" style="width: 50%;">
+            </div>
+            <div class="col-6 col-md-2 mobile-display-none">
+                <img src="./img/Logo/logo-3.png" alt="AI Excellence Award 2022" class="img-fluid" style="width: 50%;">
+            </div>
+          </div>
+        <!-- </marquee> -->
+    </div>
+
+      <!-- FAQ -->
+      <div class="faq-main-section container mt-5">
+        <div class="faq-section">
+          <h2>Frequently Asked Questions</h2>
+          <p>Scribit Solutions helps answer important questions about ML model operations</p>
+          
+          <div class="accordion" id="faqAccordion">
+            <!-- FAQ Item 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingOne">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="false" aria-controls="faqCollapseOne">
+                  1. What services does Scribit Solutions offer?
+                </button>
+              </h2>
+              <div id="faqCollapseOne" class="accordion-collapse collapse" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Scribit Solutions specializes in digital marketing, website development, SEO, content creation, social media management, branding, and business growth strategies. We provide tailored solutions to help businesses establish a strong online presence and drive engagement.
+                </div>
+              </div>
+            </div>
+    
+            <!-- FAQ Item 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                  2. How do you improve my website's SEO and CRO?
+                </button>
+              </h2>
+              <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We implement advanced SEO strategies, including keyword optimization, technical SEO, backlink building, and content marketing, to improve your website’s search engine rankings and organic traffic. Our team ensures your website meets Google’s latest algorithm updates.<BR>
+                  Our CRO strategy includes A/B testing, heatmap analysis, behavioral tracking, and funnel optimization. We analyze user interactions, identify friction points, and implement data-driven changes to maximize lead generation and sales conversions.
+                </div>
+              </div>
+            </div>
+    
+            <!-- FAQ Item 3 -->
+            <!-- <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                  3. How can Scribit Solutions help improve my website’s SEO?
+                </button>
+              </h2>
+              <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We implement advanced SEO strategies, including keyword optimization, technical SEO, backlink building, and content marketing, to improve your website’s search engine rankings and organic traffic. Our team ensures your website meets Google’s latest algorithm updates.
+                </div>
+              </div>
+            </div> -->
+    
+            <!-- FAQ Item 4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingFour">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                  3. Why should I choose Scribit Solutions for website development?
+                </button>
+              </h2>
+              <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We build fast, responsive, and SEO-friendly websites that align with your brand identity. Our expertise in custom web design, UI/UX, and e-commerce solutions ensures that your website not only looks great but also converts visitors into customers.
+                </div>
+              </div>
+            </div>
+    
+            <!-- FAQ Item 5 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingFive">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFive" aria-expanded="false" aria-controls="faqCollapseFive">
+                  4. Can Scribit Solutions handle my project?
+                </button> 
+              </h2>
+              <div id="faqCollapseFive" class="accordion-collapse collapse" aria-labelledby="faqHeadingFive" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes! We create engaging social media campaigns, manage content scheduling, run paid ads, and analyze performance to enhance your brand’s online visibility. Our strategies are tailored to increase engagement and generate leads on platforms like Instagram, Facebook, LinkedIn, and Twitter.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="offset-text btn btn-primary" data-bs-toggle="modal" data-bs-target="#queryModal"><span style="font-size: 17px; font-weight: 600;">Enquiry Now</span></p>
+
+
+        <!-- Footer Section -->
+        <footer class="footer mt-5">
+          <div class="container">
+            <div class="row gy-4">
+              <!-- Footer Logo and About -->
+              <div class="col-md-3 col-6 footer-logo">
+                <!-- <h5>SCRIBIT SOLUTIONS</h5> -->
+                <img src="./img/Logo/Logo edited.png" style="width: 200px; height: 50px;">
+                <p>
+                  Scribit Solutions, a one-stop platform for all digital requirements to grow your business digitally. 
+                  <a href="./about-us.html">Read More ...</a>
+                </p>
+                <div class="social-icons">
+                  <a href="https://www.facebook.com/scribitsolutions/"><i class="fa fa-facebook"></i></a>
+                  <a href="https://www.facebook.com/scribitsolutions/"><i class="fa fa-twitter"></i></a>
+                  <a href="https://www.instagram.com/Scribitsolutions/"><i class="fa fa-instagram"></i></a>
+                  <a href="https://in.pinterest.com/scribitsolutions/"><i class="fa fa-pinterest"></i></a>
+                  <a href="https://in.linkedin.com/company/scribit-solutions"><i class="fa fa-linkedin"></i></a>
+                </div>
+              </div>
+      
+              <!-- Useful Links -->
+              <div class="col-md-3 col-6">
+                <h5>Quick View</h5>
+                <ul>
+                  <li><a href="./blog">Blog</a></li>
+                  <li><a href="./contact-us.html">Contact us</a></li>
+                  <li><a href="./term-of-use.html">Term of Use</a></li>
+                  <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+                  <li><a href="./refund-policy.html">Refund Policy</a></li>
+                  <li><a href="./sitemap.html">Sitemap</a></li>
+                </ul>
+              </div>
+      
+              <!-- Services -->
+              <div class="col-md-3">
+                <h5>Services</h5>
+                <ul>
+                  <li><a href="./web-development.html">Website Development</a></li>
+                  <li><a href="./mobile-app-development.html">Mobile App Development</a></li>
+                  <li><a href="./digital-marketing.html">Digital Marketing</a></li>
+                  <li><a href="./whatsapp-marketing.html">WhatsApp Marketing</a></li>
+                </ul>
+              </div>
+      
+              <!-- Visit -->
+              <div class="col-md-3 contact-info">
+                <h5>Visit us</h5>
+                <ul>
+                  <li><i class="fa fa-home"></i> H 190, H Block, Sector 63, Noida, Uttar Pradesh 201301</li>
+                  <li><i class="fa fa-envelope"></i> contact@scribitsolutions.com</li>
+                  <li><i class="fa fa-whatsapp"></i> +91 8700668822</li>
+                </ul>
+              </div>
+            </div>
+            <!-- Copyright -->
+            <div class="copyright">
+              Copyright © 2019-23 Scribit Solutions | All rights reserved | Design by Scribit Solutions.
+            </div>
+          </div>
+      
+          <!-- Back to Top -->
+          <div class="back-to-top" onclick="scrollToTop()">
+            <i class="fa fa-arrow-up"></i>
+          </div>
+        </footer>
+
+      <script>
+        // Back to Top Function
+        function scrollToTop() {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      </script>
+
+      <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> -->
+      
+
+    <!-- JavaScript to Trigger Full-Width Images -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const carousel = new bootstrap.Carousel('#imageCarousel', {
+                interval: 2000, // Change image every 2 seconds
+                wrap: true // Loop carousel images
+            });
+        });
+    </script>
+
+    
+<div id="queryModal" class="modal fade" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content p-4">
+            <div class="modal-header">
+                <h5 class="modal-title">Submit Your Query</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" placeholder="Enter your message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+     <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init(); // AOS initialize
+  </script>
+
+<!-- For Smooth Scrolling -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.33/bundled/lenis.min.js"></script>
+<script>
+  const lenis = new Lenis()
+  requestAnimationFrame(function raf(time){ lenis.raf(time); requestAnimationFrame(raf) })
+</script> -->
+
+</body>
+</html>

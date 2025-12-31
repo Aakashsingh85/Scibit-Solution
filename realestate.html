@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realestate</title>
+    <link rel="stylesheet" href="./styles.css">
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+        <style>
+    
+          .navbar .dropdown-menu{
+          left: 53% !important;
+          transform: translateX(-52.4%);
+          }
+              
+          .navbar .dropdown-menu1{
+          left: 53% !important;
+          transform: translateX(-62%);
+          }
+          
+          </style> 
+
+<!-- Business Section -->
+ <style>
+  body {
+    background-color: #eef2f5;
+}
+
+/* Section Padding */
+.business-section {
+    padding: 50px 0;
+}
+
+/* Heading Styles */
+.heading {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #002c5f;
+    line-height: 1.3;
+}
+
+/* Button Styling */
+.btn-custom {
+    background-color: #002c5f;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 30px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-custom .icon {
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+.btn-custom:hover {
+    background-color: #004a99;
+}
+
+/* Image Styling */
+.laptop-img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .heading {
+        font-size: 2rem;
+        text-align: center;
+    }
+    .text-muted {
+        text-align: center;
+    }
+    .btn-custom {
+        display: block;
+        text-align: center;
+        margin: 10px auto;
+    }
+    .laptop-img {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .heading {
+        font-size: 1.8rem;
+    }
+    .laptop-img {
+        max-width: 90%;
+    }
+}
+
+ </style>
+
+ <!-- Banner section -->
+ <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: Arial, sans-serif;
+    }
+    .hero-section1 {
+        position: relative;
+        width: 100%;
+        height: 450px;
+        /* background: url('your-image.jpg') no-repeat center center/cover; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+    }
+    .overlay1 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+    }
+    .content {
+        position: relative;
+        z-index: 1;
+        max-width: 800px;
+        padding: 20px;
+    }
+    .content h1 {
+        font-size: 36px;
+        font-weight: bold;
+    }
+    .content p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+    @media (max-width: 768px) {
+        .content h1 {
+            font-size: 28px;
+        }
+        .content p {
+            font-size: 16px;
+        }
+    }
+</style>
+
+<!-- Retail Solution -->
+<!-- <style>
+  .request-info {
+      background-color: #002F6C;
+      color: white;
+      padding: 20px;
+      border-radius: 5px;
+  }
+  .btn-custom {
+      background-color: #00AEEF;
+      color: white;
+      border: none;
+  }
+  .btn-custom:hover {
+      background-color: #008ECF;
+  }
+</style> -->
+
+<style>
+  body {
+      font-family: Arial, sans-serif;
+      color: #333;
+  }
+  .retail-solutions{
+    max-width: 1200px; background-color: white; padding: 30px 60px;
+  }
+  .retail-solutions h3{
+    color: #666;
+  }
+  
+  .main-section {
+      padding: 30px 0;
+  }
+  
+  .heading1 {
+      color: #00447c;
+      font-weight: bold;
+      margin-bottom: 15px;
+      line-height: 1.4;
+      font-size: 2rem;
+  }
+  
+  .subheading {
+      color: #00447c;
+      font-weight: bold;
+      margin-top: 25px;
+      margin-bottom: 10px;
+      font-size: 19px;
+  }
+  
+  .intro-text {
+      margin-bottom: 20px;
+      line-height: 1.6;
+      color: #666;
+  }
+  
+  .info-card {
+      background-color: #00447c;
+      color: white;
+      border-radius: 0;
+      padding: 30px;
+      height: 100%;
+  }
+  
+  .info-card h2 {
+      margin-bottom: 25px;
+      font-weight: bold;
+  }
+  
+  .info-card p {
+      margin-bottom: 20px;
+  }
+  
+  .btn-consult {
+      background-color: #00a7e1;
+      color: white;
+      border-radius: 25px;
+      padding: 8px 20px;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      margin-top: 10px;
+  }
+  
+  .btn-consult:hover {
+      background-color: #0089b7;
+      color: white;
+  }
+  
+  .services-list {
+      list-style: none;
+      padding-left: 0;
+  }
+  
+  .services-list li {
+      padding: 6px 0;
+      position: relative;
+      padding-left: 20px;
+  }
+  
+  .services-list li:before {
+      content: "•";
+      color: #00447c;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+  }
+  
+  .circle-icon {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: white;
+      text-align: center;
+      margin-right: 10px;
+      line-height: 24px;
+  }
+
+
+  .ecommerce-offerings {
+            margin-top: 30px;
+        }
+        
+        .ecommerce-offerings h2 {
+            color: #00447c;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .ecommerce-offerings ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .ecommerce-offerings li {
+            padding: 5px 0;
+            position: relative;
+            padding-left: 20px;
+            color: #666;
+        }
+        
+        .ecommerce-offerings li:before {
+            content: "•";
+            color: #00447c;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .cta-banner {
+            background-color: #00447c;
+            color: white;
+            padding: 20px 30px;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        
+        .cta-banner h1 {
+            margin-bottom: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .cta-banner p {
+            margin-bottom: 0;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .btn-get-in-touch {
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 10px 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            white-space: nowrap;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        
+        .btn-get-in-touch:hover {
+            background-color: #000;
+            color: white;
+        }
+        
+        @media (max-width: 767px) {
+            .cta-banner {
+                text-align: center;
+                justify-content: center;
+            }
+            
+            .cta-banner-text {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+        }
+
+        @media (max-width: 420px) {
+        .retail-solutions{
+          padding: 30px 20px;
+        }
+        .right-sidebar{
+          padding-left: 0px !important;
+          padding-right: 29px;
+        }
+        .business-section{
+          padding-top: 0px !important;
+        }
+      }
+</style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand" href="./index.html">
+        <img src="./img/Logo/logo.png" alt="Logo">
+      </a>
+      <!-- Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="learnDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">COMPANY</a>
+            <div class="dropdown-menu dropdown-menu-full" aria-labelledby="learnDropdown" style="width: 120px; right: 20px; left: 0% !important;">
+                <a class="dropdown-item" href="./about-us.html">About Us</a>
+                <a class="dropdown-item" href="./careers.html">Careers</a>
+                <a class="dropdown-item" href="./contact-us.html">Contact Us</a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="./services.html" id="solutionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              SERVICES
+            </a>
+            <div class="dropdown-menu dropdown-menu-full" aria-labelledby="solutionsDropdown">
+              <div class="content-wrapper">
+                <section class="services-section">
+                    <div class="container">
+                      <div class="row">
+                        <!-- Description Section -->
+                        <div class="col-md-5 mobile-display-none" style="margin-left: 20px; text-align: justify;">
+                          <img src="./img/headerSection/view-from-hands-pretty-woman-sitting-table-black-shirt-working-laptop-co-working-office-stationery-hands-typing-drinking-coffee-freelance.jpg" alt="Laptop and Coffee" class="img-fluid mb-3" style="width: 80%; height: 40vh;">
+                          <p class="services-description" style="width: 80%;">
+                            Scribit Solutions is a one-stop solution for all your digital requirements; thus, we are Scribit Solutions. We possess a team of admirably talented Digital Marketers, Web Developers and Designers, Content creators.
+                          </p>
+                          <a href="./services.html" class="btn btn-primary contact-btn" style="width: 40%; font-size: 13px; color: white;">EXPLORE SERVICES</a>
+                        </div>
+                        <!-- Links Section -->
+                        <div class="col-md-6">
+                          <div class="row">
+                            <!-- cOLUMN 2 -->
+                            <div class="col-md-6 mb-4">
+                              <h6>WEB DEVELOPMENT</h6>
+                              <a href="./web-development.html">Website Development</a>
+                              <a href="./cms.html">Content Management System (CMS)</a>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                              <a href="./mobile-app-development.html"><h6>MOBILE APP DEVELOPMENT</h6></a>
+                              <a href="./android-app-development.html">Android App Development</a>
+                              <a href="./ios-app-development.html">IOS App Development</a>
+                            </div>
+
+                            <!-- Column 3 -->
+                            <div class="col-md-6 mb-4">
+                              <a href="./digital-marketing.html"><h6>Digital Marketing</h6></a>
+                              <a href="./search-engine-optimization.html">Search Engine Optimization</a>
+                              <a href="./social-media-optimization.html">Social Media Optimization</a>
+                              <a href="./search-engine-marketing.html">Search Engine Marketing</a>
+                              <a href="./social-media-marketing.html">Social Media Marketing</a>
+                            </div>
+                            <!-- Column 3 -->
+                            
+                            <!-- Column 4 -->
+                            <div class="col-md-6 mb-4">
+                              <h6>Content Writing</h6>
+                              <a href="./promotional-content.html">Promotional Writing</a>
+                              <a href="./technical-writing.html">Technical Writing</a>
+                              <a href="./whatsapp-marketing.html"><h6>Whatsapp Marketing</h6></a>
+                            </div>
+                            
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item dropdown"> 
+            <a class="nav-link dropdown-toggle" href="#" id="industryDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">INDUSTRY</a>
+            <div class="dropdown-menu dropdown-menu1 dropdown-menu-full" aria-labelledby="industryDropdown">
+              <div class="content-wrapper">
+                <section class="services-section">
+                    <div class="container">
+                      <div class="row">
+                        <!-- Description Section -->
+                        <div class="col-md-5 mobile-display-none" style="margin-left: 20px; text-align: justify;">
+                          <img src="./img/headerSection/person-working-html-computer_23-2150038860.png" alt="Laptop and Coffee" class="img-fluid mb-3" style="width: 80%; height: 40vh;">
+                          <p class="services-description" style="width: 80%;">
+                            Scribit Solutions helps accelerate innovation and gratify industry specific best-practices and methodologies to help run your core business efficiently.
+                          </p>
+                          <a href="./services.html" class="btn btn-primary contact-btn" style="width: 40%; font-size: 13px; color: white;">EXPLORE SERVICES</a>
+                        </div>
+                        <!-- Links Section -->
+                        <div class="col-md-6">
+                          <div class="row">
+                            <!-- Column 1 -->
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./retail-and-ecommerce.html"><h6>Retail and Ecommerce </h6></a>
+                            </div>
+
+                            <!-- cOLUMN 2 -->
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./education-and-e-learning.html"><h6>Education and E-Learning</h6></a>
+                            </div>
+                            <!-- Column 3 -->
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./travel-and-tourism.html"> <h6>Travel and Tourism</h6></a>
+                            </div>
+                            <!-- Column 3 -->
+                            
+                            <!-- Column 4 -->
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./realestate.html"><h6>Real Estate</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./automotive.html"><h6>Automotive</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./manufacturing.html"><h6>Manufacturing</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                              <a href="./professional-services.html"><h6>Professional Services</h6></a>
+                            </div>
+                            <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                              <a href="./logistics-and-transportation.html"><h6>Logistics and Transportation</h6></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./portfolio.html">PORTFOLIO</a>
+          </li>
+          <div class="nav-item">
+            <a class="btn btn-primary contact-number" href="./contact-us.html">Free Consultation</a>
+          </div>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+      <section class="hero-section1" style="background: url('./img/Industries/realestate.jpg') no-repeat center center/cover;">
+        <div class="overlay1"></div>
+        <div class="content">
+            <h1>REALESTATE</h1>
+            <p>Making tomorrow’s retail industry more effective, efficient and affordable by building IT solutions that positively impact the business of retailers.</p>
+        </div>
+    </section>
+
+  <div class="container-fluid main-section">
+    <div class="container retail-solutions">
+        <div class="row">
+            <!-- Left content section -->
+            <div class="col-lg-8 col-md-12" style="border-right:1px solid #bdbbbb; padding-right:40px ;">
+                <h1 class="heading1"> SCRIBIT SOLUTIONS PROVIDES IT SOLUTIONS THAT POSITIVELY IMPACTS THE BUSINESS OF RETAILERS.</h1>
+                
+                <p class="intro-text">The future of retail sector is astronomic. In 2013, within the United States itself, one million retail stores are provisioned, accounting to revenue of four trillion dollars. As the technology is advancing, retail industry perceives a change in the way they fine-tune with consumers. Furnishing technological solutions for the retail industry for over a decade, Scribit Solutions strives to bring business and consumer closer.</p>
+                
+                <h2 class="subheading">CHALLENGES AND OPPORTUNITIES</h2>
+                
+                <h3 class="subheading">Sales Endeavor:</h3>
+                <p class="intro-text">The online space is advantageous as compared to traditional brick-and-mortar stores, with the ability to cater to a divergent target audience, minus the convolutions. Technology empowers you to develop a centralized system that is customized to cater varied demographics.</p>
+                
+                <h3 class="subheading">Retailing across Multiple Platforms:</h3>
+                <p class="intro-text">Owing to technological amelioration, buyers no longer rely on sojourning physical stores to make purchase decisions. Ad hoc consumers utilize web-enabled devices such as smart phones, tablets, laptops and desktops, to research and purchase products.</p>
+                
+                <h3 class="subheading">Consolidated Processes:</h3>
+                <p class="intro-text">Increased efficacy of your retail business means exceeding annuity and sound ROI. Retail businesses that are seeking technological assistance to streamline their processes are empowered to render better customer service, thus promoting brand loyalty.</p>
+                
+                <h3 class="subheading">Augmenting Digital Market:</h3>
+                <p class="intro-text">Retail industry aptly exemplifies the importance of digital marketing and SEO in the current market scenario. Websites having the right keyword density enjoy higher rankings on search engines like Yahoo!, Google and Bing. Regularly monitoring the online performance of your brand is essential, especially when marketing is trending at such a rapid pace.</p>
+                
+                <h2 class="subheading">HOW SCRIBIT SOLUTIONS DELIVERS BUSINESS VALUE</h2>
+                <p class="intro-text">At Scribit Solutions we develop innovative and dynamic technological interfaces for your retail business. Our retail consultants associate closely with your business to comprehend consumer behavior, target audience statistics and suggest best practices that are customized for your business model. Scribit Solutions works with you to maximize the productivity of your business resources.</p>
+                
+                <h3 class="subheading">Retailers:</h3>
+                <p class="intro-text">Creating a memorable and sustainable brand image is paramount for the online success of your business. Scribit Solutions renders an optimized solution that is easily manageable and is in sync with your brand message. At Scribit Solutions, we are capable of delivering end-to-end business solutions including mobile or iPad apps and full-cycle CRM system that reflect your business model.</p>
+                    
+                <h3 class="subheading">Product Retailers:</h3>
+                <p class="intro-text">Developing a viable product for the retail marketplace involves devising apt methodology, fine-tuned with rigorous testing. A solution which is customized for multiple platforms has the advantage of reaching a wider target audience operating any web-enabled device.</p>
+                
+                <div class="ecommerce-offerings">
+                  <h2>SCRIBIT SOLUTIONS' RETAIL AND ECOMMERCE SERVICE OFFERINGS</h2>
+                  <ul>
+                      <li>Facilities Management Solutions</li>
+                      <li>Business-centric Ecommerce/ B2C Solutions</li>
+                      <li>Full-Cycle ERP / CRM solutions</li>
+                      <li>Point-of-Sales(POS) Systems Integration</li>
+                      <li>Inventory Management Solutions</li>
+                      <li>Legacy Migration Solutions</li>
+                      <li>Web 2.0/ 3.0, Mobile Technology and SaaS Enablement</li>
+                      <li>Web Applications / Portals</li>
+                      <li>Application Development and Maintenance</li>
+                  </ul>
+                  
+                  <p class="intro-text">To know more about our retail and ecommerce service offerings and to get in touch with us, please complete our request information form and we shall get in touch with you shortly.</p>
+                  
+                  <div class="row cta-banner">
+                      <div class="col-md-9 cta-banner-text">
+                          <p>Make your ideas turn into reality</p>
+                          <h1 style="font-size: 23px;">with our web & digital marketing solutions</h1>
+                      </div>
+                      <a href="./contact-us.html" class="col-md-3 btn btn-get-in-touch">Get in touch now!</a>
+                  </div>
+              </div>
+          </div>
+
+            
+            
+            <!-- Right sidebar section -->
+            <div class="col-lg-4 col-md-12 mt-md-4 mt-lg-0 right-sidebar" style="max-height: 320px; padding-left: 30px;">
+                <div class="info-card">
+                    <h2>REQUEST INFORMATION</h2>
+                    <p>To start a dialogue with our consultant, please complete our contact form and we shall get in touch with you shortly.</p>
+                    <a href="./contact-us.html" class="btn btn-consult">
+                      <span class="icon" style="margin-right: 2px;">⦿</span> CONSULT OUR EXPERTS
+                    </a>
+                    <!-- <a href="#" class="btn btn-primary btn-custom"> 
+                      <span class="icon">⦿</span> CONSULT OUR EXPERTS
+                  </a> -->
+                </div>
+                
+                <div class="mt-4 mobile-display-none">
+                    <h2 class="subheading">RETAIL SOLUTIONS</h2>
+                    <ul class="services-list">
+                        <li>Ecommerce / B2C Solutions</li>
+                        <li>ERP / CRM Solutions</li>
+                        <li>Facilities Management Solutions</li>
+                        <li>Point-of-Sales(POS) Systems Integration</li>
+                        <li>Inventory Management</li>
+                        <li>Legacy Migration Solutions</li>
+                        <li>Web Applications / Portals</li>
+                        <li>Application Development and Maintenance</li>
+                        <li>Mobile Applications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Business Section -->
+<section class="business-section py-5">
+  <div class="container">
+      <div class="row align-items-center">
+          <!-- Left Side: Text Content -->
+          <div class="col-lg-6 col-md-12 text-center text-lg-start">
+              <h1 class="heading">
+                 OUR CHARTER IS TO MAKE<br>
+                  IT THINK, TALK AND <BR><span class="text-danger">PERFORM</span>
+                  LIKE A BUSINESS.
+              </h1>
+              <p class="text-muted">
+                At Scribit Solutions, we deliver feature-integrated, custom mobile app development services that are compatible across leading platforms. We assure flexibility, scalability, and simplicity for quick app deployment and enhance customer engagement. Our mobile app development solutions hold the potential to unlock innovative business opportunities for sustained growth and success.
+              </p>
+              <a href="./contact-us.html" class="btn btn-primary btn-custom"> 
+                   CONSULT OUR EXPERTS
+              </a>
+          </div>
+
+          <!-- Right Side: Image -->
+          <div class="col-lg-6 col-md-12 text-center mt-4 mt-lg-0">
+              <img src="./img/webdevelopment/20542.jpg" alt="Laptop Dashboard" class="img-fluid laptop-img">
+          </div>
+      </div>
+  </div>
+</section>
+
+      <!-- Our Commitment & Gaurantee -->
+      <section class="commitment-section">
+        <div class="container">
+          <!-- Section Heading -->
+          <h2 style="font-size: 2.5rem;">OUR COMMITMENT & <span>GUARANTEE</span></h2>
+          <p>
+            Scribit Solutions delivers robust, scalable, and high-performance software, web, and mobile app development services to help you harness the power of technology, consulting, and maximize your online business investment.
+          </p>
+    
+          <!-- Commitment Cards -->
+          <div class="row g-4">
+            <div class="col-md-4 col-lg-2.5">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/transparency.png" alt="Transparency Icon">
+                <h6>100% TRANSPARENCY</h6>
+                <p>
+                  At Scribit Solutions, we believe in complete transparency with our clients and keep them fully updated during the entire development production cycle.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-2.5">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/ontime-delivery.png" alt="On-Time Delivery Icon">
+                <h6>95% ONTIME DELIVERY</h6>
+                <p>
+                  Our pursuit of agile development methodology has resulted in a 95% on-time delivery track record for the past 20+ years of our operations.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-2.5">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/free-support.png" alt="Free Support Icon">
+                <h6>FREE 30 DAYS SUPPORT</h6>
+                <p>
+                  We take complete responsibility for our work and provide free 30 days support to all our customers even after the software or mobile app has been launched.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-2.5">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/flexible.png" alt="Flexible Engagement Icon">
+                <h6>FLEXIBLE ENGAGEMENTS</h6>
+                <p>
+                  Scribit Solutions offers tailor-made engagement models, crafted to meet the exact requirements of clients with diverse business needs.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-2.5">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/free-support.png" alt="Support Icon">
+                <h6>24X7 SUPPORT</h6>
+                <p>
+                  Our communication channels are open 24/7 to connect you with the appropriate team of experts to ensure smooth project execution.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 col-lg-2.5">
+              <div class="commitment-card">
+                <img src="./img/OurCommitment/24-hours.png" alt="Support Icon">
+                <h6>24X7 SUPPORT</h6>
+                <p>
+                  Our communication channels are open 24/7 to connect you with the appropriate team of experts to ensure smooth project execution.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+            <!-- Why Choose us -->
+            <section class="why-choose-section">
+              <div class="row container">
+                <div class="col-md-6">
+                <!-- Heading -->
+                <h2>WHY DO CUSTOMERS IN OVER <span>50+</span> COUNTRIES CHOOSE SCRIBIT SOLUTIONS?</h2>
+            
+                <!-- Features Grid
+                <div class="features-grid">
+                  <div class="feature-box">FLEXIBLE ENGAGEMENT MODELS</div>
+                  <div class="feature-box">24X7 SUPPORT ACROSS ALL TIMEZONES</div>
+                  <div class="feature-box">COMPETITIVE PRICING & ONTIME DELIVERY</div>
+                  <div class="feature-box mobile-display-none">STATE OF THE ART IT INFRASTRUCTURE</div>
+                  <div class="feature-box mobile-display-none">STRONG TECHNOLOGY COMPETENCY</div>
+                  <div class="feature-box mobile-display-none">SEAMLESS COMMUNICATION</div>
+                </div> -->
+
+                <ul style="color: white; margin-top: 11%;">
+                  <li>Rated 5.0 on Clutch, Trustpilot and GoodFirms.</li>
+                  <li>20+ years in mobile app design, development and marketing.</li>
+                  <li>1500+ apps live on Play store and App store with 15 million+ downloads.</li>
+                  <li>300+ dedicated mobile app developers and programmers.</li>
+                  <li>Mobile app development services from startups to large enterprises.</li>
+                  <li>100% Satisfaction & Moneyback Guarantee.</li>
+              </ul>
+            
+                </div>
+            
+                <div class="col-md-6">
+                <!-- Testimonial -->
+                <div class="testimonial-section">
+                  <img src="./img/website/happy-employees-on-a-successful-team.webp" class="img-fluid w-100" alt="Testimonial Background">
+                  
+                  <!-- Bootstrap Carousel -->
+                  <div id="testimonialCarousel" class="carousel slide testimonial-text" data-bs-ride="carousel">
+                      <!-- Bullet Indicators -->
+                      <div class="carousel-indicators">
+                          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" style="background-color: black;"></button>
+                          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" style="background-color: black;"></button>
+                          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" style="background-color: black;"></button>
+                      </div>
+          
+                      <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <h5><strong>Mrs. Nikita</strong> <span class="text-primary">. AVIA DENTAL</span></h5>
+                            <p>"You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am really satisfied with my first service."</p>
+                        </div>
+                        <div class="carousel-item">
+                            <h5><strong>Mr. Arvind</strong> <span class="text-primary">. TECH CORP</span></h5>
+                            <p>"Great pricing and support by the team. Got my website done within the deadline and with constant support. Keep it up!"</p>
+                        </div>
+                        <div class="carousel-item">
+                            <h5><strong>Mr. Avinash</strong> <span class="text-primary">. INNOVATE INC</span></h5>
+                            <p>"Writer was very thorough in their writing. They proved to be very knowledgeable on the subject and they were very prompt."</p>
+                        </div>
+                    </div>
+          
+                      <!-- Carousel Controls -->
+                      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      </button>
+                      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      </button>
+                  </div>
+              </div>
+            
+                </div>
+            
+                <!-- Explore Button -->
+                <!-- <div class="explore-btn1">
+                  <button>EXPLORE YOUR NEXT</button>
+                </div> -->
+              </div>
+            </section>
+      
+
+            <!-- when sucess matter -->
+      <section class="success-section" style="background-color: #e9edf3;">
+        <h1>WHEN <span class="highlight">SUCCESS</span> MATTERS</h1>
+        <p>
+            WE ARE COMMITTED TO BUILDING ROBUST AND SCALABLE APPLICATIONS THAT CREATE EFFICIENT BUSINESS 
+            PROCESSES AND ADD VALUE TO OUR CUSTOMERS' BUSINESSES.
+        </p>
+        <a href="./contact-us.html" class="cta-button"> CONSULT WITH EXPERTS</a>
+    </section>
+
+          <p class="offset-text btn btn-primary" data-bs-toggle="modal" data-bs-target="#queryModal"><span style="font-size: 17px; font-weight: 600;">Enquiry Now</span></p>
+
+        <!-- Footer Section -->
+        <footer class="footer mt-5">
+          <div class="container">
+            <div class="row gy-4">
+              <!-- Footer Logo and About -->
+              <div class="col-md-3 col-6 footer-logo">
+                <!-- <h5>SCRIBIT SOLUTIONS</h5> -->
+                <img src="./img/Logo/Logo edited.png" style="width: 200px; height: 50px;">
+                <p>
+                  Scribit Solutions, a one-stop platform for all digital requirements to grow your business digitally. 
+                  <a href="./about-us.html">Read More ...</a>
+                </p>
+                <div class="social-icons">
+                  <a href="https://www.facebook.com/scribitsolutions/"><i class="fa fa-facebook"></i></a>
+                  <a href="https://www.facebook.com/scribitsolutions/"><i class="fa fa-twitter"></i></a>
+                  <a href="https://www.instagram.com/Scribitsolutions/"><i class="fa fa-instagram"></i></a>
+                  <a href="https://in.pinterest.com/scribitsolutions/"><i class="fa fa-pinterest"></i></a>
+                  <a href="https://in.linkedin.com/company/scribit-solutions"><i class="fa fa-linkedin"></i></a>
+                </div>
+              </div>
+      
+              <!-- Useful Links -->
+              <div class="col-md-3 col-6">
+                <h5>Quick View</h5>
+                <ul>
+                  <!-- <li><a href="./blog">Blog</a></li> -->
+                  <li><a href="./contact-us.html">Contact us</a></li>
+                  <li><a href="./term-of-use.html">Term of Use</a></li>
+                  <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+                  <li><a href="./refund-policy.html">Refund Policy</a></li>
+                  <li><a href="./sitemap.html">Sitemap</a></li>
+                </ul>
+              </div>
+      
+              <!-- Services -->
+              <div class="col-md-3">
+                <h5>Services</h5>
+                <ul>
+                  <li><a href="./web-development.html">Website Development</a></li>
+                  <li><a href="./mobile-app-development.html">Mobile App Development</a></li>
+                  <li><a href="./digital-marketing.html">Digital Marketing</a></li>
+                  <li><a href="./whatsapp-marketing.html">WhatsApp Marketing</a></li>
+                </ul>
+              </div>
+      
+              <!-- Visit -->
+              <div class="col-md-3 contact-info">
+                <h5>Visit us</h5>
+                <ul>
+                  <li><i class="fa fa-home"></i> H 190, H Block, Sector 63, Noida, Uttar Pradesh 201301</li>
+                  <li><i class="fa fa-envelope"></i> contact@scribitsolutions.com</li>
+                  <li><i class="fa fa-whatsapp"></i> +91 8700668822</li>
+                </ul>
+              </div>
+            </div>
+            <!-- Copyright -->
+            <div class="copyright">
+              Copyright © 2019-23 Scribit Solutions | All rights reserved | Design by Scribit Solutions.
+            </div>
+          </div>
+      
+          <!-- Back to Top -->
+          <div class="back-to-top" onclick="scrollToTop()">
+            <i class="fa fa-arrow-up"></i>
+          </div>
+        </footer>
+
+  <div id="queryModal" class="modal fade" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content p-4">
+            <div class="modal-header">
+                <h5 class="modal-title">Submit Your Query</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" placeholder="Enter your message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

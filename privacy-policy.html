@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Scribit Solutions</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./styles.css">
+
+     <!-- Banner section -->
+ <style>
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+  body {
+      font-family: Arial, sans-serif;
+  }
+  .hero-section1 {
+      position: relative;
+      width: 100%;
+      height: 450px;
+      /* background: url('your-image.jpg') no-repeat center center/cover; */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+  }
+  .overlay1 {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+  }
+  .content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      padding: 20px;
+  }
+  .content h1 {
+      font-size: 36px;
+      font-weight: bold;
+  }
+  .content p {
+      font-size: 18px;
+      margin-top: 10px;
+  }
+  @media (max-width: 768px) {
+      .content h1 {
+          font-size: 28px;
+      }
+      .content p {
+          font-size: 16px;
+      }
+  }
+</style>
+
+
+    <style>
+        /* Navbar dropdown positioning */
+        .navbar .dropdown-menu {
+            left: 53% !important;
+            transform: translateX(-52.4%);
+        }
+            
+        .navbar .dropdown-menu1 {
+            left: 53% !important;
+            transform: translateX(-62%);
+        }
+        
+        /* Privacy page specific styling */
+        .privacy-banner {
+            background-color: #f8f9fa;
+            padding: 40px 0;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .privacy-banner h1 {
+            color: #2c3e50;
+            font-weight: 600;
+            margin: 0;
+        }
+        
+        .privacy-container {
+            background-color: #fff;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+            padding: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .privacy-container h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        .privacy-container h2 {
+            font-size: 22px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+        
+        .privacy-container p, 
+        .privacy-container ul, 
+        .privacy-container ol {
+            margin-bottom: 15px;
+            color: #555;
+            line-height: 1.7;
+        }
+        
+        .privacy-container ul, 
+        .privacy-container ol {
+            padding-left: 25px;
+        }
+        
+        .privacy-container li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .last-updated {
+            font-style: italic;
+            margin-bottom: 25px;
+            color: #6c757d;
+        }
+        
+        .contact-info-section {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            z-index: 100;
+            transition: background-color 0.3s;
+        }
+        
+        .back-to-top:hover {
+            background-color: #1a252f;
+        }
+        
+        /* Responsive styling */
+        @media (max-width: 992px) {
+            .privacy-container {
+                padding: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .privacy-banner {
+                padding: 30px 0;
+            }
+            
+            .privacy-container {
+                padding: 25px;
+                margin-bottom: 30px;
+            }
+            
+            .privacy-container h1 {
+                font-size: 24px;
+            }
+            
+            .privacy-container h2 {
+                font-size: 20px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .privacy-banner {
+                padding: 20px 0;
+            }
+            
+            .privacy-container {
+                padding: 20px 15px;
+                box-shadow: 0 1px 8px rgba(0, 0, 0, 0.05);
+            }
+            
+            .privacy-container h1 {
+                font-size: 22px;
+            }
+            
+            .privacy-container h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container">
+          <!-- Logo -->
+          <a class="navbar-brand" href="./index.html">
+            <img src="./img/Logo/logo.png" alt="Logo">
+          </a>
+          <!-- Toggle Button -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- Navbar Links -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="learnDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">COMPANY</a>
+                <div class="dropdown-menu dropdown-menu-full" aria-labelledby="learnDropdown" style="width: 120px; right: 20px; left: 0% !important;">
+                    <a class="dropdown-item" href="./about-us.html">About Us</a>
+                    <a class="dropdown-item" href="./careers.html">Careers</a>
+                    <a class="dropdown-item" href="./contact-us.html">Contact Us</a>
+                </div>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="./services.html" id="solutionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SERVICES
+                </a>
+                <div class="dropdown-menu dropdown-menu-full" aria-labelledby="solutionsDropdown">
+                  <div class="content-wrapper">
+                    <section class="services-section">
+                        <div class="container">
+                          <div class="row">
+                            <!-- Description Section -->
+                            <div class="col-md-5 mobile-display-none" style="margin-left: 20px; text-align: justify;">
+                              <img src="./img/headerSection/view-from-hands-pretty-woman-sitting-table-black-shirt-working-laptop-co-working-office-stationery-hands-typing-drinking-coffee-freelance.jpg" alt="Laptop and Coffee" class="img-fluid mb-3" style="width: 80%; height: 40vh;">
+                              <p class="services-description" style="width: 80%;">
+                                Scribit is a one-stop solution for all your digital requirements; thus, we are Scribit Solutions. We possess a team of admirably talented Digital Marketers, Web Developers and Designers, Content creators.
+                              </p>
+                              <a href="./services.html" class="btn btn-primary contact-btn" style="width: 40%; font-size: 13px; color: white;">EXPLORE SERVICES</a>
+                            </div>
+                            <!-- Links Section -->
+                            <div class="col-md-6">
+                              <div class="row">
+                                <!-- cOLUMN 2 -->
+                                <div class="col-md-6 mb-4">
+                                  <h6>WEB DEVELOPMENT</h6>
+                                  <a href="./web-development.html">Website Development</a>
+                                  <a href="./cms.html">Content Management System (CMS)</a>
+                                </div>
+    
+                                <div class="col-md-6 mb-4">
+                                  <a href="./mobile-app-development.html"><h6>MOBILE APP DEVELOPMENT</h6></a>
+                                  <a href="./android-app-development.html">Android App Development</a>
+                                  <a href="./ios-app-development.html">IOS App Development</a>
+                                </div>
+    
+                                <!-- Column 3 -->
+                                <div class="col-md-6 mb-4">
+                                  <a href="./digital-marketing.html"><h6>Digital Marketing</h6></a>
+                                  <a href="./search-engine-optimization.html">Search Engine Optimization</a>
+                                  <a href="./social-media-optimization.html">Social Media Optimization</a>
+                                  <a href="./search-engine-marketing.html">Search Engine Marketing</a>
+                                  <a href="./social-media-marketing.html">Social Media Marketing</a>
+                                </div>
+                                <!-- Column 3 -->
+                                
+                                <!-- Column 4 -->
+                                <div class="col-md-6 mb-4">
+                                  <h6>Content Writing</h6>
+                                  <a href="./promotional-content.html">Promotional Writing</a>
+                                  <a href="./technical-writing.html">Technical Writing</a>
+                                  <a href="./whatsapp-marketing.html"><h6>Whatsapp Marketing</h6></a>
+                                </div>
+                                
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item dropdown"> 
+                <a class="nav-link dropdown-toggle" href="#" id="industryDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">INDUSTRY</a>
+                <div class="dropdown-menu dropdown-menu1 dropdown-menu-full" aria-labelledby="industryDropdown">
+                  <div class="content-wrapper">
+                    <section class="services-section">
+                        <div class="container">
+                          <div class="row">
+                            <!-- Description Section -->
+                            <div class="col-md-5 mobile-display-none" style="margin-left: 20px; text-align: justify;">
+                              <img src="./img/headerSection/person-working-html-computer_23-2150038860.png" alt="Laptop and Coffee" class="img-fluid mb-3" style="width: 80%; height: 40vh;">
+                              <p class="services-description" style="width: 80%;">
+                                Scribit Solutions helps accelerate innovation and gratify industry specific best-practices and methodologies to help run your core business efficiently.
+                              </p>
+                              <a href="./services.html" class="btn btn-primary contact-btn" style="width: 40%; font-size: 13px; color: white;">EXPLORE SERVICES</a>
+                            </div>
+                            <!-- Links Section -->
+                            <div class="col-md-6">
+                              <div class="row">
+                                <!-- Column 1 -->
+                                <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                                  <a href="./retail-and-ecommerce.html"><h6>Retail and Ecommerce </h6></a>
+                                </div>
+    
+                                <!-- cOLUMN 2 -->
+                                <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                                  <a href="./education-and-e-learning.html"><h6>Education and E-Learning</h6></a>
+                                </div>
+                                <!-- Column 3 -->
+                                <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                                  <a href="./travel-and-tourism.html"> <h6>Travel and Tourism</h6></a>
+                                </div>
+                                <!-- Column 3 -->
+                                
+                                <!-- Column 4 -->
+                                <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                                  <a href="./realestate.html"><h6>Real Estate</h6></a>
+                                </div>
+                                <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                                  <a href="./automotive.html"><h6>Automotive</h6></a>
+                                </div>
+                                <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                                  <a href="./manufacturing.html"><h6>Manufacturing</h6></a>
+                                </div>
+                                <div class="col-md-5 mb-5" style="border-bottom: 1px solid #e5e5e5 !important; margin-right: 20px;">
+                                  <a href="./professional-services.html"><h6>Professional Services</h6></a>
+                                </div>
+                                <div class="col-md-5 mb-5 margin-left-zero" style="border-bottom: 1px solid #e5e5e5 !important; margin-left: 20px;">
+                                  <a href="./logistics-and-transportation.html"><h6>Logistics and Transportation</h6></a>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./portfolio.html">PORTFOLIO</a>
+              </li>
+              <div class="nav-item">
+                <a class="btn btn-primary contact-number" href="./contact-us.html">Free Consultation</a>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    <section class="hero-section1" style="background: url('./img/Industries/realestate.jpg') no-repeat center center/cover;">
+      <div class="overlay1"></div>
+      <div class="content">
+          <h1>PRIVACY POLICY</h1>
+          <p>Making tomorrow’s retail industry more effective, efficient and affordable by building IT solutions that positively impact the business of retailers.</p>
+      </div>
+  </section>
+
+    
+    <!-- Privacy Policy Content -->
+    <div class="container">
+        <div class="privacy-container">
+            <p class="last-updated">Last Updated: April 15, 2025</p>
+            
+            <p>At Scribit Solutions, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.</p>
+            
+            <h2>1. Information We Collect</h2>
+            <p>We may collect information about you in a variety of ways. The information we may collect via the Website includes:</p>
+            
+            <h2>1.1. Personal Data</h2>
+            <p>When you use our services or contact us, we may collect personally identifiable information, such as your:</p>
+            <ul>
+                <li>Name</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Mailing address</li>
+                <li>Company information</li>
+                <li>Job title</li>
+            </ul>
+            
+            <h2>1.2. Derivative Data</h2>
+            <p>Information our servers automatically collect when you access the Website, such as your IP address, browser type, operating system, access times, and the pages you have viewed directly before and after accessing the Website.</p>
+            
+            <h2>1.3. Financial Data</h2>
+            <p>Financial information, such as data related to your payment method (e.g., credit card number, bank account details) when you purchase our services. We store only very limited financial information that we need to complete transactions.</p>
+            
+            <h2>1.4. Mobile Device Data</h2>
+            <p>Device information, such as your mobile device ID, model, and manufacturer, and information about the location of your device, if you access the Website from a mobile device.</p>
+            
+            <h2>1.5. Third-Party Data</h2>
+            <p>Information from third parties, such as personal information or network friends, if you connect your account to the third party and grant the Website permission to access this information.</p>
+            
+            <h2>2. Use of Your Information</h2>
+            <p>Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the Website to:</p>
+            <ul>
+                <li>Create and manage your account</li>
+                <li>Fulfill and manage orders for services</li>
+                <li>Deliver targeted advertising, newsletters, and other promotional materials</li>
+                <li>Email you regarding your account or services</li>
+                <li>Process payments and refunds</li>
+                <li>Request feedback and contact you about your use of the Website</li>
+                <li>Resolve disputes and troubleshoot problems</li>
+                <li>Respond to customer service requests</li>
+                <li>Improve the Website and our service offerings</li>
+                <li>Compile anonymous statistical data and analysis for use internally or with third parties</li>
+            </ul>
+            
+            <h2>3. Disclosure of Your Information</h2>
+            <p>We may share information we have collected about you in certain situations. Your information may be disclosed as follows:</p>
+            
+            <h2>3.1. By Law or to Protect Rights</h2>
+            <p>If we believe the release of information about you is necessary to respond to legal process, to investigate or remedy potential violations of our policies, or to protect the rights, property, and safety of others, we may share your information as permitted or required by any applicable law, rule, or regulation.</p>
+            
+            <h2>3.2. Third-Party Service Providers</h2>
+            <p>We may share your information with third parties that perform services for us or on our behalf, including payment processing, data analysis, email delivery, hosting services, customer service, and marketing assistance.</p>
+            
+            <h2>3.3. Marketing Communications</h2>
+            <p>With your consent, or with an opportunity for you to withdraw consent, we may share your information with third parties for marketing purposes, as permitted by law.</p>
+            
+            <h2>3.4. Interactions with Other Users</h2>
+            <p>If you interact with other users of the Website, those users may see your name, profile photo, and descriptions of your activity.</p>
+            
+            <h2>3.5. Online Postings</h2>
+            <p>When you post comments, contributions, or other content to the Website, your posts may be viewed by all users and may be publicly distributed outside the Website in perpetuity.</p>
+            
+            <h2>3.6. Business Transfers</h2>
+            <p>We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</p>
+            
+            <h2>4. Security of Your Information</h2>
+            <p>We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against any interception or other type of misuse.</p>
+            
+            <h2>5. Cookies and Web Beacons</h2>
+            <p>We may use cookies, web beacons, tracking pixels, and other tracking technologies on the Website to help customize the Website and improve your experience. Most browsers are set to accept cookies by default. You can remove or reject cookies, but be aware that such action could affect the availability and functionality of the Website.</p>
+            
+            <h2>6. Third-Party Websites</h2>
+            <p>The Website may contain links to third-party websites and applications of interest, including advertisements and external services, that are not affiliated with us. Once you have used these links to leave the Website, any information you provide to these third parties is not covered by this Privacy Policy, and we cannot guarantee the safety and privacy of your information.</p>
+            
+            <h2>7. Children's Privacy</h2>
+            <p>We do not knowingly collect information from children under the age of 13. If you are under the age of 13, please do not submit any personal information through the Website. We encourage parents and legal guardians to monitor their children's Internet usage and to help enforce our Privacy Policy by instructing their children never to provide personal information on the Website without their permission.</p>
+            
+            <h2>8. Your Rights</h2>
+            <p>You have certain rights regarding your personal information. These include:</p>
+            <ul>
+                <li>The right to access your personal information</li>
+                <li>The right to rectify your personal information if it is inaccurate or incomplete</li>
+                <li>The right to delete your personal information</li>
+                <li>The right to restrict the processing of your personal information</li>
+                <li>The right to object to the processing of your personal information</li>
+                <li>The right to data portability</li>
+            </ul>
+            
+            <h2>9. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. The updated version will be indicated by an updated "Last Updated" date and the updated version will be effective as soon as it is accessible. We encourage you to review this Privacy Policy frequently to be informed of how we are protecting your information.</p>
+            
+            <div class="contact-info-section">
+                <h2>10. Contact Us</h2>
+                <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
+                <p>
+                    Scribit Solutions<br>
+                    Email: contact@scribitsolutions.com<br>
+                    Phone: +91 8700668822<br>
+                    Address: H 190, H Block, Sector 63, Noida, Uttar Pradesh 201301
+                </p>
+            </div>
+        </div>
+    </div>
+
+          <p class="offset-text btn btn-primary" data-bs-toggle="modal" data-bs-target="#queryModal"><span style="font-size: 17px; font-weight: 600;">Enquiry Now</span></p>
+    
+    <!-- Footer Section -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- Footer Logo and About -->
+                <div class="col-md-3 col-6 footer-logo">
+                    <img src="./img/Logo/Logo edited.png" style="width: 200px; height: 50px;">
+                    <p>
+                    Scribit Solutions, a one-stop platform for all digital requirements to grow your business digitally. 
+                    <a href="./about-us.html">Read More ...</a>
+                    </p>
+                    <div class="social-icons">
+                    <a href="https://www.facebook.com/scribitsolutions/"><i class="fa fa-facebook"></i></a>
+                    <a href="https://www.facebook.com/scribitsolutions/"><i class="fa fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/Scribitsolutions/"><i class="fa fa-instagram"></i></a>
+                    <a href="https://in.pinterest.com/scribitsolutions/"><i class="fa fa-pinterest"></i></a>
+                    <a href="https://in.linkedin.com/company/scribit-solutions"><i class="fa fa-linkedin"></i></a>
+                    </div>
+                </div>
+        
+                <!-- Useful Links -->
+                <div class="col-md-3 col-6">
+                    <h5>Quick View</h5>
+                    <ul>
+                    <!-- <li><a href="./blog">Blog</a></li> -->
+                    <li><a href="./contact-us.html">Contact us</a></li>
+                    <li><a href="./term-of-use.html">Term of Use</a></li>
+                    <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="./refund-policy.html">Refund Policy</a></li>
+                    <li><a href="./sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+        
+                <!-- Services -->
+                <div class="col-md-3">
+                    <h5>Services</h5>
+                    <ul>
+                    <li><a href="./web-development.html">Website Development</a></li>
+                    <li><a href="./mobile-app-development.html">Mobile App Development</a></li>
+                    <li><a href="./digital-marketing.html">Digital Marketing</a></li>
+                    <li><a href="./whatsapp-marketing.html">WhatsApp Marketing</a></li>
+                    </ul>
+                </div>
+        
+                <!-- Visit -->
+                <div class="col-md-3 contact-info">
+                    <h5>Visit us</h5>
+                    <ul>
+                    <li><i class="fa fa-home"></i> H 190, H Block, Sector 63, Noida, Uttar Pradesh 201301</li>
+                    <li><i class="fa fa-envelope"></i> contact@scribitsolutions.com</li>
+                    <li><i class="fa fa-whatsapp"></i> +91 8700668822</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="copyright">
+                Copyright © 2019-25 Scribit Solutions | All rights reserved | Design by Scribit Solutions.
+            </div>
+        </div>
+  
+        <!-- Back to Top -->
+        <div class="back-to-top" onclick="scrollToTop()">
+            <i class="fa fa-arrow-up"></i>
+        </div>
+    </footer>
+
+    <div id="queryModal" class="modal fade" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content p-4">
+            <div class="modal-header">
+                <h5 class="modal-title">Submit Your Query</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" placeholder="Enter your message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+  
+    <script>
+        // Back to Top Function
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        // Show back-to-top button when scrolling down
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+    </script>
+  
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
